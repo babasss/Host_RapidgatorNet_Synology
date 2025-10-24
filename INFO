@@ -1,0 +1,10 @@
+{
+"name": "RapidgatorNet", 
+"hostprefix": "rapidgator.net", 
+"displayname": "RapidgatorNet", 
+"version": "0.2", 
+"authentication": "yes", 
+"module": "RapidgatorNet.php", 
+"class": "RapidgatorNetHosting", 
+"description": "Rapidgator via API" 
+}
